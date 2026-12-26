@@ -1,0 +1,18 @@
+# Google Drive virtual shortcut files (unreadable by Git on Windows)
+*.gdoc
+*.gsheet
+*.gslides
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Python, Jupyter & OS temporary files
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.venv/
+*.tmp
+~$*.xlsx
+~$*.docx
+~$*.pdf
